@@ -1,0 +1,12 @@
+venv\Scripts\activate
+
+pip list
+pip install opencv-python==4.7.0.68
+pip install mediapipe == 8.9.0.1
+pip install scikit-learn==1.2.0
+pip install opencv;
+
+
+python inference_classifier.py
+python create1_dataset_2.py
+python train_classifier_1.py
